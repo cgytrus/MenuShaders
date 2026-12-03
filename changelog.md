@@ -1,3 +1,6 @@
+## v1.4.6
+- updated to Geode 6.1.0 and Geometry Dash 2.2091
+
 ## v1.4.5
 - updated to 2.2081 (thanks rooot!!)
 
